@@ -1,0 +1,5 @@
+# Python 3.11 or never is requried (3.x needs it ) 
+
+streamlit==1.40.0
+pandas==2.2.3 
+
